@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Celestify Android app handles location, files and online requests.">
+  <meta name="referrer" content="no-referrer">
+  <title>Celestify Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; --ink:#f0efff; --muted:#cac7dc; --line:#3b3a56; --accent:#c9b9ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#101020; color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
+    main { max-width:48rem; margin:auto; padding:clamp(1.25rem,5vw,3.75rem); }
+    header { padding:1rem 0 1.45rem; border-bottom:1px solid var(--line); }
+    .brand { margin:0; color:var(--accent); font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:.84rem; }
+    h1 { margin:.3rem 0 .65rem; font-size:clamp(2rem,7vw,3.5rem); line-height:1.07; }
+    h2 { margin:1.9rem 0 .5rem; font-size:1.24rem; line-height:1.3; }
+    p { margin:.55rem 0 .85rem; }
+    .updated { color:var(--muted); font-size:.9rem; }
+    a { color:var(--accent); overflow-wrap:anywhere; text-underline-offset:.2em; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:.25em; }
+    ul { padding-inline-start:1.3rem; }
+    li + li { margin-top:.45rem; }
+    footer { margin-top:2.25rem; padding-top:.95rem; border-top:1px solid var(--line); color:var(--muted); }
+    @media print {
+      :root { color-scheme:light; --ink:#111; --muted:#343434; --line:#aaa; --accent:#26205f; }
+      body { background:#fff; }
+      main { max-width:none; padding:0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">Celestify</p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: <time datetime="2026-12-18">18 December 2026</time></p>
+  </header>
+
+  <p>This policy explains how Celestify, an Android app for exploring the sky,
+    planning observations and stacking astrophotography images, handles information.
+    Celestify does not require you to create a Celestify account.</p>
+
+  <section aria-labelledby="location">
+    <h2 id="location">Location and device sensors</h2>
+    <p>Celestify uses your observing location to calculate what is visible in your
+      sky and to show local observing times. You can set that location manually or
+      let the app use your Android device location. If you grant permission, Android
+      may provide approximate or precise coordinates, depending on your settings.
+      Celestify saves the observing location on your device and uses it for calculations
+      on your device, including compass correction. Compass and motion readings are
+      processed on your device. You can revoke location access in Android Settings.
+      To remove a saved observing location, replace it in the app or clear the app’s storage.</p>
+  </section>
+
+  <section aria-labelledby="files">
+    <h2 id="files">Photos, astronomical files and notifications</h2>
+    <p>Celestify accesses files you choose through the Android file picker to
+      align, stack, edit or export images. This processing takes place on
+      your device. Celestify does not send selected images or their metadata
+      to a server for stacking or editing. The app may keep working files on
+      your device so that a stack can run in the background or be resumed.
+      If you choose a file from cloud storage, or export to it, that provider
+      handles the file according to its own policy.</p>
+    <p>Celestify uses local notifications for enabled astronomy reminders and
+      for stacking status. You can manage notifications in Android Settings.</p>
+  </section>
+
+  <section aria-labelledby="internet">
+    <h2 id="internet">Online features and third-party services</h2>
+    <p>Online requests go to the services that provide the requested content.
+      These services receive standard network information such as your IP
+      address and the content requested. Depending on the feature, this includes:</p>
+    <ul>
+      <li><strong>Astronomy search and star data:</strong> Object names, catalogue
+        IDs or coordinates in the sky may be sent to SIMBAD, ESA’s Gaia Archive
+        or VizieR mirrors to retrieve astronomical records.</li>
+      <li><strong>Sky imagery:</strong> In versions with downloadable survey
+        imagery, Celestify requests tiles for the region of the sky being viewed,
+        such as DSS2 Color tiles served through ESA Sky.</li>
+      <li><strong>Articles, news and orbit data:</strong> Celestify may request
+        object descriptions from Wikipedia, astronomy news and images from
+        publishers including ESA, ESO, NASA JPL, Astronomy and Space.com, and
+        public satellite orbit data from CelesTrak.</li>
+    </ul>
+    <p>Sky coordinates and tile IDs refer to objects or regions in the sky.
+      Celestify does not include your device’s GPS coordinates as fields in
+      these content requests. Providers may process or retain their own logs
+      under their own policies. When you open an external link, the destination
+      handles that visit according to its own policy.</p>
+  </section>
+
+  <section aria-labelledby="retention">
+    <h2 id="retention">Storage, security and deletion</h2>
+    <p>Celestify stores settings, saved objects, cached content and working
+      files in storage managed by Android. It uses HTTPS for the online content
+      requests described above. It does not sell personal information or use
+      your location or photos for advertising.</p>
+    <p>Saved settings and objects stay on your device until you replace or
+      remove them, clear app storage, or uninstall the app. Cached and working
+      files can also be removed by clearing app storage. This does not delete
+      your original files or copies you exported outside the app. Android
+      backup and device transfer can affect what is restored: Celestify’s
+      backup rules exclude the stores used for observing location and app
+      preferences. External files and provider records must be managed separately.</p>
+  </section>
+
+  <section aria-labelledby="website">
+    <h2 id="website">This policy page</h2>
+    <p>This page has no forms, analytics scripts or embedded third-party
+      content. If you view it on GitHub Pages, GitHub logs visitor IP
+      addresses for security as described in its
+      <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages documentation</a>.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Privacy questions and requests</h2>
+    <!-- Replace this link if you designate a different public support contact. -->
+    <p>For privacy questions or requests, contact the Celestify developer
+      through <a href="https://www.instagram.com/astro_.0101/">@astro_.0101 on Instagram</a>.
+      If you message the developer, the information you choose to provide is
+      used to respond and handle your request. Please do not include passwords,
+      precise location or original images in your first message.</p>
+  </section>
+
+  <footer>Updates to this policy will be posted here with a revised date.</footer>
+</main>
+</body>
+</html>
